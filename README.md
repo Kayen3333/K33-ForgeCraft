@@ -96,7 +96,7 @@ This is a completely new pack. Tools and materials of the old ForgeCraft do not 
 
 ## Works together with my other packs
 
-Lucky Blocks can drop materials and forged tools. With SpellCraft, a spell and a Gold Ingot on the Forging Anvil become an upgrade. Other packs of mine can add their own materials to ForgeCraft. You need none of them.
+Lucky Blocks can drop materials and forged tools. Materials and upgrades of my other packs appear in the ForgeCraft guide by themselves as soon as you add the pack. With SpellCraft, eight of its spells become upgrades: lay the spell book and a Gold Ingot on the Forging Anvil. You need none of them.
 
 ## How to install
 
